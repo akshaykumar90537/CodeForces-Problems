@@ -1,0 +1,1 @@
+{"name":"Local: paladrome_twist","url":"d:\\CF.CP PROGRAMING\\paladrome_twist.cpp","tests":[{"id":1739280843883,"input":"5\n6\nabccba\n2\ncf\n4\nadfa\n8\nabaazaba\n2\nml\n","output":"YES\nNO\nYES\nNO\nNO\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CF.CP PROGRAMING\\paladrome_twist.cpp","group":"local","local":true}
