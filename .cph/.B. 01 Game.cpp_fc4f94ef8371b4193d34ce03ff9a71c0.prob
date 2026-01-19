@@ -1,0 +1,1 @@
+{"name":"Local: B","url":"d:\\CF.CP PROGRAMING\\B. 01 Game.cpp","tests":[{"id":1768497444166,"input":"3\n01\n1111\n0011\n","output":"DA\nNET\nNET\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CF.CP PROGRAMING\\B. 01 Game.cpp","group":"local","local":true}

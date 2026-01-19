@@ -1,0 +1,1 @@
+{"name":"Local: B","url":"d:\\CF.CP PROGRAMING\\B. Fix You.cpp","tests":[{"id":1768225554370,"input":"4\n3 3\nRRD\nDDR\nRRC\n1 4\nDDDC\n6 9\nRDDDDDRRR\nRRDDRRDDD\nRRDRDRRDR\nDDDDRDDRR\nDRRDRDDDR\nDDRDRRDDC\n1 1\nC\n","output":"1\n3\n9\n0\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CF.CP PROGRAMING\\B. Fix You.cpp","group":"local","local":true}
